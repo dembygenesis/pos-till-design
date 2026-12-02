@@ -8,7 +8,7 @@ one, so the panel on the right can show any step: `?v=v04` is version 4.
 ## Follow along
 
 ```sh
-git clone <this repo> till && cd till && npm ci
+git clone https://github.com/dembygenesis/pos-till-design.git till && cd till && npm ci
 npm run dev                            # open http://localhost:3000, the panel is on the right
 git switch -c my-lesson-01 lesson-00   # start lesson 1 where lesson 0 ends
 git checkout lesson-01 -- tests/       # lesson 1's tests: red until you build it
