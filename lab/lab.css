@@ -64,3 +64,17 @@
 .lab-empty {
   color: #888;
 }
+
+/* On a phone the panel goes below the till, so the till keeps the full width
+   its own phone layout is built for. */
+@media (max-width: 768px) {
+  .lab {
+    grid-template-columns: 1fr;
+  }
+  .lab-panel {
+    position: static;
+    max-height: none;
+    border-left: none;
+    border-top: 1px solid #ddd;
+  }
+}
